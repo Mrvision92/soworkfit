@@ -8,9 +8,9 @@ import { FieldLines } from "@/components/football/FieldLines";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Préparation physique football (7–15 ans)",
+  title: "Préparation physique football (7–16 ans)",
   description:
-    "Préparation physique individuelle pour jeunes footballeurs de 7 à 15 ans : explosivité, vitesse, coordination, technique, endurance. Première séance offerte.",
+    "Préparation physique individuelle pour jeunes footballeurs de 7 à 16 ans : explosivité, vitesse, coordination, technique, endurance. Première séance offerte.",
 };
 
 const axes = [
@@ -27,7 +27,7 @@ export default function FootballPage() {
     <>
       <PageHeader
         photo="footballHeader"
-        kicker="Préparation physique football · 7–15 ans"
+        kicker="Préparation physique football · 7–16 ans"
         title={
           <>
             Travaille ce qui fait
@@ -112,7 +112,7 @@ export default function FootballPage() {
               <span className="text-metal">offert.</span>
             </h2>
             <p className="mx-auto mt-6 max-w-md text-base text-sand">
-              7–15 ans, tous niveaux, tous postes. Venez tester une séance.
+              7–16 ans, tous niveaux, tous postes. Venez tester une séance.
             </p>
             <div className="mt-10">
               <Button href="/reserver?coaching=football">

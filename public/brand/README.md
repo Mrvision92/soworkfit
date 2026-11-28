@@ -27,17 +27,17 @@ modifier (ajuster éventuellement `alt`/`pos` dans `src/lib/photos.ts`) :
 
 | Fichier | Emplacement | Cadrage conseillé |
 |---|---|---|
-| `hero.jpg` | Accueil — visuel principal | vertical 4:5, sombre |
-| `portrait-home.jpg` | Accueil — section coach | vertical 3:4 |
-| `portrait-apropos.jpg` | Page À propos | vertical 3:4 |
-| `prive-home.jpg` | Accueil — bande coachings | horizontal 4:3 |
-| `prive-page.jpg` | Page Coaching — privé | vertical 4:5 |
-| `collectif-home.jpg` | Accueil — bande coachings | horizontal 4:3 |
-| `collectif-page.jpg` | Page Coaching — collectif | vertical 4:5 |
-| `enfants.jpg` | Page Enfants | horizontal 4:3 |
-| `jeunes-edito.jpg` | Accueil — bande coachings | horizontal 4:3 |
-| `football.jpg` | Page Football | horizontal 4:3 |
-| `nutrition.jpg` | Accueil — fond section nutrition | horizontal large |
+| `hero.webp` | Accueil — visuel principal | vertical 4:5, sombre |
+| `portrait-home.webp` | Accueil — section coach | vertical 3:4 |
+| `portrait-apropos.webp` | Page À propos | vertical 3:4 |
+| `prive-home.webp` | Accueil — bande coachings | horizontal 4:3 |
+| `prive-page.webp` | Page Coaching — privé | vertical 4:5 |
+| `collectif-home.webp` | Accueil — bande coachings | horizontal 4:3 |
+| `collectif-page.webp` | Page Coaching — collectif | vertical 4:5 |
+| `enfants.webp` | Page Enfants | horizontal 4:3 |
+| `jeunes-edito.webp` | Accueil — bande coachings | horizontal 4:3 |
+| `football.webp` | Page Football | horizontal 4:3 |
+| `nutrition.webp` | Accueil — fond section nutrition | horizontal large |
 
 Les blocs **avant/après** (Résultats) restent volontairement des
 placeholders : n'y mettre que de vraies transformations clients.

@@ -87,6 +87,7 @@ export function PlanForm() {
               <input
                 className={inputCls}
                 placeholder="Prénom *"
+                aria-label="Prénom"
                 autoComplete="given-name"
                 value={form.prenom}
                 onChange={(e) => setForm({ ...form, prenom: e.target.value })}
@@ -94,6 +95,7 @@ export function PlanForm() {
               <input
                 className={inputCls}
                 placeholder="Nom *"
+                aria-label="Nom"
                 autoComplete="family-name"
                 value={form.nom}
                 onChange={(e) => setForm({ ...form, nom: e.target.value })}
@@ -102,6 +104,7 @@ export function PlanForm() {
                 className={inputCls}
                 type="email"
                 placeholder="E-mail *"
+                aria-label="E-mail"
                 autoComplete="email"
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
@@ -110,6 +113,7 @@ export function PlanForm() {
                 className={inputCls}
                 type="tel"
                 placeholder="Téléphone *"
+                aria-label="Téléphone"
                 autoComplete="tel"
                 value={form.tel}
                 onChange={(e) => setForm({ ...form, tel: e.target.value })}
@@ -187,6 +191,7 @@ export function PlanForm() {
                 min={5}
                 max={120}
                 placeholder="Âge (ans)"
+                aria-label="Âge (ans)"
                 value={form.age}
                 onChange={(e) => setForm({ ...form, age: e.target.value })}
               />
@@ -196,6 +201,7 @@ export function PlanForm() {
                 min={20}
                 max={250}
                 placeholder="Poids (kg)"
+                aria-label="Poids (kg)"
                 value={form.poids}
                 onChange={(e) => setForm({ ...form, poids: e.target.value })}
               />
@@ -205,6 +211,7 @@ export function PlanForm() {
                 min={80}
                 max={230}
                 placeholder="Taille (cm)"
+                aria-label="Taille (cm)"
                 value={form.taille}
                 onChange={(e) => setForm({ ...form, taille: e.target.value })}
               />
@@ -217,6 +224,7 @@ export function PlanForm() {
             <textarea
               className={`${inputCls} min-h-28 resize-y`}
               placeholder="Allergies, blessures, habitudes alimentaires, contraintes d'horaires…"
+                aria-label="Allergies, blessures, habitudes alimentaires, contraintes d'horaires…"
               value={form.note}
               onChange={(e) => setForm({ ...form, note: e.target.value })}
             />

@@ -5,6 +5,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { StickyCTA } from "@/components/layout/StickyCTA";
 import { HashScroll } from "@/components/HashScroll";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import "./globals.css";
 
 const instrumentSans = Instrument_Sans({
@@ -37,6 +38,20 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "fr_FR",
     type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "SO WORKFIT — Coaching sportif",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${site.name} — Coaching sportif personnalisé`,
+    description,
+    images: ["/og-image.jpg"],
   },
   robots: { index: true, follow: true },
 };
@@ -64,7 +79,16 @@ export default function RootLayout({
     <html
       lang="fr"
       className={`${instrumentSans.variable} ${instrumentSerif.variable}`}
+      suppressHydrationWarning
     >
+      <head>
+        {/* Exécuté avant le premier rendu : masque l'intro déjà vue. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(sessionStorage.getItem("sw-intro-seen")==="1")document.documentElement.classList.add("intro-seen")}catch(e){}`,
+          }}
+        />
+      </head>
       <body>
         <script
           type="application/ld+json"
@@ -75,6 +99,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <StickyCTA />
+        <WhatsAppButton />
       </body>
     </html>
   );

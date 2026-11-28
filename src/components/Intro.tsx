@@ -5,6 +5,9 @@ import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
 const KEY = "sw-intro-seen";
+/** Classe posée sur <html> (script inline du layout + clic « Entrer ») :
+ *  masque l'intro en CSS avant tout rendu, donc aucun flash au retour. */
+export const INTRO_SEEN_CLASS = "intro-seen";
 const ease = [0.16, 1, 0.3, 1] as const;
 
 /** Préfixe de déploiement (GitHub Pages) — vide en local. */
@@ -17,20 +20,23 @@ const bp = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
  */
 export function Intro() {
   const [open, setOpen] = useState(true);
+  // Intro déjà vue : on la retire sans animation de sortie.
+  const [instant, setInstant] = useState(false);
   const reduce = useReducedMotion();
 
   useEffect(() => {
-    try {
-      if (sessionStorage.getItem(KEY) === "1") setOpen(false);
-    } catch {}
+    if (document.documentElement.classList.contains(INTRO_SEEN_CLASS)) {
+      setInstant(true);
+      setOpen(false);
+    }
   }, []);
 
   useEffect(() => {
-    document.documentElement.style.overflow = open ? "hidden" : "";
+    document.documentElement.style.overflow = open && !instant ? "hidden" : "";
     return () => {
       document.documentElement.style.overflow = "";
     };
-  }, [open]);
+  }, [open, instant]);
 
   const enter = () => {
     try {
@@ -38,6 +44,10 @@ export function Intro() {
     } catch {}
     setOpen(false);
   };
+
+  // Posée après l'animation de sortie, pour ne pas couper le fondu.
+  const markSeen = () =>
+    document.documentElement.classList.add(INTRO_SEEN_CLASS);
 
   const appear = (delay: number) =>
     reduce
@@ -49,17 +59,19 @@ export function Intro() {
         };
 
   return (
-    <AnimatePresence>
+    <AnimatePresence onExitComplete={markSeen}>
       {open && (
         <motion.div
           key="intro"
           exit={
-            reduce
-              ? { opacity: 0 }
-              : { opacity: 0, scale: 1.06, filter: "blur(10px)" }
+            instant
+              ? { opacity: 0, transition: { duration: 0 } }
+              : reduce
+                ? { opacity: 0 }
+                : { opacity: 0, scale: 1.06, filter: "blur(10px)" }
           }
           transition={{ duration: 0.7, ease }}
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-[#0a0908]"
+          className="sw-intro fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-[#0a0908]"
         >
           {/* Halo pulsant derrière le logo */}
           <div

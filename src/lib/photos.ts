@@ -34,45 +34,45 @@ export const photos: Record<
   { src: string; alt: string; pos?: string }
 > = {
   hero: {
-    src: `${bp}/photos/hero.jpg`,
+    src: `${bp}/photos/hero.webp`,
     alt: "Athlète saisissant une barre de musculation dans une salle sombre",
     pos: "center 30%",
   },
   portraitHome: {
-    src: `${bp}/photos/portrait-home.jpg`,
+    src: `${bp}/photos/portrait-home.webp`,
     alt: "Coach sportif, bras croisés, dans sa salle d'entraînement",
     pos: "center 20%",
   },
   portraitAPropos: {
-    src: `${bp}/photos/portrait-apropos.jpg`,
+    src: `${bp}/photos/portrait-apropos.webp`,
     alt: "Portrait d'un coach en salle de sport, lumière chaude",
   },
   priveHome: {
-    src: `${bp}/photos/prive-home.jpg`,
+    src: `${bp}/photos/prive-home.webp`,
     alt: "Coach corrigeant la posture d'un client pendant des pompes",
   },
   privePage: {
-    src: `${bp}/photos/prive-page.jpg`,
+    src: `${bp}/photos/prive-page.webp`,
     alt: "Coach guidant un client sur rameur en séance individuelle",
   },
   collectifHome: {
-    src: `${bp}/photos/collectif-home.jpg`,
+    src: `${bp}/photos/collectif-home.webp`,
     alt: "Petit groupe en squat barre lors d'une session collective",
   },
   collectifPage: {
-    src: `${bp}/photos/collectif-page.jpg`,
+    src: `${bp}/photos/collectif-page.webp`,
     alt: "Session collective avec élastiques de résistance",
   },
   enfants: {
-    src: `${bp}/photos/enfants.jpg`,
+    src: `${bp}/photos/enfants.webp`,
     alt: "Deux enfants courant vers un ballon dans la lumière dorée",
   },
   jeunesEdito: {
-    src: `${bp}/photos/jeunes-edito.jpg`,
+    src: `${bp}/photos/jeunes-edito.webp`,
     alt: "Jeunes joueurs disputant un ballon à l'entraînement",
   },
   football: {
-    src: `${bp}/photos/football.jpg`,
+    src: `${bp}/photos/football.webp`,
     alt: "Jeunes footballeurs en plein duel devant le but",
     pos: "center 65%",
   },
@@ -107,7 +107,7 @@ export const photos: Record<
     pos: "72% center",
   },
   nutrition: {
-    src: `${bp}/photos/nutrition.jpg`,
+    src: `${bp}/photos/nutrition.webp`,
     alt: "Ingrédients frais et céréales sur une table en ardoise sombre",
     pos: "18% center",
   },

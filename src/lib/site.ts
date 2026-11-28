@@ -18,8 +18,8 @@ export const site = {
   /** Adresse complète — à renseigner. Affichée + structured data uniquement si présente. */
   address: "",
 
-  /** URL de production — à renseigner au déploiement. */
-  url: "https://soworkfit.example",
+  /** URL publique du site (SEO, aperçus de partage, sitemap). */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://mrvision92.github.io/soworkfit",
 
   contact: {
     /** Format international, ex : "+32470000000" */
@@ -42,6 +42,24 @@ export const site = {
     enfants: "",
     football: "",
     appel: "",
+  },
+
+  /**
+   * Mentions légales — obligatoires pour un site professionnel.
+   * À compléter avec les informations officielles de l'activité.
+   * Chaque champ n'est affiché que s'il est renseigné.
+   */
+  legal: {
+    /** Nom ou raison sociale de l'éditeur, ex : "Soufiane Benchekh (EI)" */
+    editor: "",
+    /** Statut juridique, ex : "Entreprise individuelle", "SRL", "SAS" */
+    status: "",
+    /** Adresse du siège / domiciliation */
+    address: "",
+    /** N° d'immatriculation : SIRET (France) ou BCE / TVA (Belgique) */
+    registration: "",
+    /** Directeur·rice de la publication */
+    publicationDirector: "",
   },
 
   offers: {
@@ -111,7 +129,7 @@ export const coachings: {
     id: "football",
     num: "04",
     title: "Préparation football",
-    audience: "Jeunes joueurs — 7–15 ans",
+    audience: "Jeunes joueurs — 7–16 ans",
     hook: "Travaille ce qui fait la différence sur le terrain.",
     points: [
       "Explosivité, vitesse, accélération",
@@ -123,3 +141,33 @@ export const coachings: {
     href: "/football",
   },
 ];
+
+/**
+ * Transformations clients — UNIQUEMENT des parcours réels, avec l'accord
+ * écrit du client. Photos à déposer dans /public/photos/resultats/.
+ * Tant que la liste est vide, le site affiche un encart « bientôt ».
+ *
+ * Exemple :
+ * { avant: "/photos/resultats/karim-avant.jpg", apres: "/photos/resultats/karim-apres.jpg",
+ *   prenom: "Karim", objectif: "Perte de poids", duree: "4 mois", resultat: "−9 kg" }
+ */
+export const transformations: {
+  avant: string;
+  apres: string;
+  prenom: string;
+  objectif: string;
+  duree: string;
+  resultat: string;
+}[] = [];
+
+/**
+ * Témoignages clients — UNIQUEMENT de vrais avis (copiés d'un message,
+ * d'un avis Google, etc.). Liste vide = section masquée.
+ *
+ * Exemple : { texte: "…", prenom: "Sarah", coaching: "Coaching collectif" }
+ */
+export const temoignages: {
+  texte: string;
+  prenom: string;
+  coaching: string;
+}[] = [];

@@ -7,7 +7,7 @@ import { FinalCTA } from "@/components/home/FinalCTA";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `À propos — ${site.coach}`,
+  title: "À propos",
   description: `${site.coach}, coaching sportif depuis ${site.experienceYears} ans. Coaching privé, collectif, enfants et préparation physique football.`,
 };
 

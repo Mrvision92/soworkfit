@@ -23,7 +23,7 @@ export function Hero() {
 
   return (
     <section className="relative flex min-h-svh items-end overflow-hidden bg-[#0a0908] md:items-center">
-      {/* Photo plein écran — fichier remplaçable : /public/photos/hero.jpg */}
+      {/* Photo plein écran — fichier remplaçable : /public/photos/hero.webp */}
       <motion.div
         className="absolute inset-0"
         initial={reduce ? false : { opacity: 0, scale: 1.06 }}
@@ -97,7 +97,7 @@ export function Hero() {
               (d, i) => (
                 <span key={d} className="flex items-center gap-3">
                   {i > 0 && (
-                    <span aria-hidden className="text-[#d9b478]/70">
+                    <span aria-hidden className="hidden text-[#d9b478]/70 sm:inline">
                       ·
                     </span>
                   )}

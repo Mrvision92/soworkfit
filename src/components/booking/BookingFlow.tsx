@@ -215,6 +215,7 @@ export function BookingFlow() {
               <input
                 className={inputCls}
                 placeholder="Prénom *"
+                aria-label="Prénom"
                 autoComplete="given-name"
                 value={form.prenom}
                 onChange={(e) => setForm({ ...form, prenom: e.target.value })}
@@ -222,6 +223,7 @@ export function BookingFlow() {
               <input
                 className={inputCls}
                 placeholder="Nom *"
+                aria-label="Nom"
                 autoComplete="family-name"
                 value={form.nom}
                 onChange={(e) => setForm({ ...form, nom: e.target.value })}
@@ -230,6 +232,7 @@ export function BookingFlow() {
                 className={inputCls}
                 type="tel"
                 placeholder="Téléphone *"
+                aria-label="Téléphone"
                 autoComplete="tel"
                 value={form.tel}
                 onChange={(e) => setForm({ ...form, tel: e.target.value })}
@@ -238,6 +241,7 @@ export function BookingFlow() {
                 className={inputCls}
                 type="email"
                 placeholder="E-mail *"
+                aria-label="E-mail"
                 autoComplete="email"
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
@@ -247,8 +251,9 @@ export function BookingFlow() {
                   className={inputCls}
                   type="number"
                   min={7}
-                  max={15}
-                  placeholder="Âge de l'enfant (7–15) *"
+                  max={coaching === "football" ? 16 : 15}
+                  placeholder={`Âge de l'enfant (7–${coaching === "football" ? 16 : 15}) *`}
+                  aria-label="Âge de l'enfant"
                   value={form.ageEnfant}
                   onChange={(e) => setForm({ ...form, ageEnfant: e.target.value })}
                 />
@@ -257,6 +262,7 @@ export function BookingFlow() {
                 <input
                   className={inputCls}
                   placeholder="Club / niveau (facultatif)"
+                aria-label="Club / niveau (facultatif)"
                   value={form.club}
                   onChange={(e) => setForm({ ...form, club: e.target.value })}
                 />

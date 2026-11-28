@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/performance",
     "/reeducation",
     "/remise-en-forme",
+    "/mentions-legales",
   ];
   return routes.map((r) => ({
     url: `${site.url}${r}`,

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://mrvision92.github.io/soworkfit/sitemap.xml

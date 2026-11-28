@@ -7,6 +7,7 @@ import { Methode } from "@/components/home/Methode";
 import { Transformations } from "@/components/home/Transformations";
 import { Nutrition } from "@/components/home/Nutrition";
 import { FinalCTA } from "@/components/home/FinalCTA";
+import { EbookTeaser } from "@/components/home/EbookTeaser";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
       <Methode />
       <Transformations />
       <Nutrition />
+      <EbookTeaser />
       <FinalCTA />
     </>
   );

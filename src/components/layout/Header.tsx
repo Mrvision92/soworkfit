@@ -13,6 +13,7 @@ const links = [
   { href: "/football", label: "Football" },
   { href: "/a-propos", label: "À propos" },
   { href: "/resultats", label: "Résultats" },
+  { href: "/ebook", label: "E-book" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -31,6 +32,7 @@ export function Header() {
     "/football",
     "/reeducation",
     "/remise-en-forme",
+    "/ebook",
   ];
   const dark = photoRoutes.includes(pathname) && !scrolled && !open;
 

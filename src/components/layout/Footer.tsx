@@ -8,6 +8,7 @@ const coachingLinks = [
   { href: "/enfants", label: "Enfants (7–15 ans)" },
   { href: "/football", label: "Football (7–16 ans)" },
   { href: "/plan-alimentaire", label: "Plan alimentaire" },
+  { href: "/ebook", label: "E-book — Le Programme" },
 ];
 
 const objectifLinks = [

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { site } from "@/lib/site";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
 /**
@@ -22,6 +23,14 @@ export function StickyCTA() {
 
   if (pathname === "/reserver") return null;
 
+  // Page e-book : le bouton sert la vente, pas la réservation.
+  const onEbook = pathname === "/ebook";
+  if (onEbook && !site.ebook.checkoutUrl) return null;
+  const href = onEbook ? "#offre" : "/reserver";
+  const label = onEbook
+    ? "Obtenir le programme →"
+    : "Réserver ma séance offerte →";
+
   return (
     <AnimatePresence>
       {visible && (
@@ -33,10 +42,10 @@ export function StickyCTA() {
           className="fixed inset-x-0 bottom-0 z-40 p-3 md:hidden"
         >
           <Link
-            href="/reserver"
+            href={href}
             className="flex items-center justify-center gap-2 rounded-full bg-bronze px-6 py-4 text-[0.95rem] font-semibold text-white shadow-[0_10px_30px_rgba(29,29,31,0.18)]"
           >
-            Réserver ma séance offerte →
+            {label}
           </Link>
         </motion.div>
       )}

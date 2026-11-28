@@ -62,6 +62,43 @@ export const site = {
     publicationDirector: "",
   },
 
+  /**
+   * E-book — page /ebook.
+   * checkoutUrl : lien de paiement d'une plateforme qui encaisse ET envoie
+   * le PDF automatiquement (Gumroad, Lemon Squeezy, Payhip, Systeme.io…).
+   * Tant que checkoutUrl est vide, le bouton affiche « Bientôt disponible ».
+   * Les listes décrivent le contenu : à ajuster au contenu réel de l'e-book.
+   */
+  ebook: {
+    title: "Le Programme SO\u00a0WORKFIT",
+    subtitle: "Entraînement + nutrition + suivi à distance",
+    /** Prix affiché, ex : "29 €" — vide = prix masqué */
+    price: "",
+    /** Ancien prix barré (optionnel), ex : "39 €" */
+    oldPrice: "",
+    checkoutUrl: "",
+    format: "PDF",
+    training: [
+      "Un parcours par niveau : débutant, intermédiaire, avancé",
+      "Des séances détaillées, prêtes à suivre",
+      "Une progression structurée, semaine après semaine",
+      "Les consignes techniques pour bien exécuter chaque mouvement",
+    ],
+    nutrition: [
+      "Les bases d'une alimentation adaptée à votre objectif",
+      "Des repères simples pour composer vos repas",
+      "Les ajustements selon perte de poids ou prise de masse",
+      "Une approche durable — pas un régime restrictif",
+    ],
+    /** Suivi à distance inclus — préciser ici la durée / le canal si besoin */
+    followUp: [
+      "Un coach professionnel pour répondre à vos questions",
+      "Des ajustements selon vos progrès et vos retours",
+      "Un accompagnement à distance, où que vous soyez",
+      "Vous n'êtes jamais seul face au programme",
+    ],
+  },
+
   offers: {
     firstSession: "Première séance offerte",
     nutrition: "Programme alimentaire offert jusqu'à la fin de l'année",

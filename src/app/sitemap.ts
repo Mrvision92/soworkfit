@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/performance",
     "/reeducation",
     "/remise-en-forme",
+    "/ebook",
     "/mentions-legales",
   ];
   return routes.map((r) => ({
